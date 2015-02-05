@@ -1,4 +1,4 @@
-# La wiki oficial de Sobre CCTW_GM alpha!
+# La wiki oficial de CCTW_GM alpha!
 ##Bienvenido
 Si estás buscando información sobre el sistema **CCTW-GM**, aquí es el lugar adecuado. Este es el repositorio oficial de la comunidad que mantiene los códigos, documentación para usuarios, desarrolladores y colaboradores.
 ##Sobre CCTW_GM
